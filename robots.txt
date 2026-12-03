@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gitfoundry-test-clients-gitfoundry.github.io/test-ord_a0f1c8ce892d2fd0bdb0f388a1deebe1646ab083cf7584beea76384b9c552b94/sitemap.xml
